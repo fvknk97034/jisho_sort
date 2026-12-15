@@ -41,7 +41,7 @@ jobs:
     - uses: actions/checkout@4f1f4aec02e41874fa0262ea8ff5172d7978ad1e
 
     - name: Set up Ruby ${{ matrix.ruby-version }}
-      uses: ruby/setup-ruby@e65c17d16e57e481586a6a5a0282698790062f92
+      uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973
       with:
         ruby-version: ${{ matrix.ruby-version }}
         bundler-cache: true
